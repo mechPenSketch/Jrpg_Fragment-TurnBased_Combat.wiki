@@ -1,5 +1,5 @@
 ## Milestone 1: One-on-one
-- [ ] Layout
+- [ ] Layout (Progress: 2/3 Items)
 - [ ] Formulate Game Logic
 - [ ] Basic Attack
 - [ ] Win/Lose Results
